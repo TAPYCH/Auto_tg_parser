@@ -1,0 +1,14 @@
+# Секреты и конфиги
+.env
+*.session
+*.session-journal
+
+# База данных и временные файлы
+*.db
+downloads/
+__pycache__/
+*.log
+
+# Виртуальное окружение
+venv/
+.vscode/
